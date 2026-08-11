@@ -38,7 +38,7 @@ Interested in developing data-driven solutions for real-world technical and busi
 - Worked with data visualization and KPI reporting.
 
 
-## SELECTED PROJECTS
+## PROJECTS
 
 ### AI Decision Intelligence Platform
 **Python | SQL | Machine Learning | Data Analytics**
@@ -66,5 +66,5 @@ Artificial Intelligence · Machine Learning · Data Science · Data Analytics ·
 **Master of Science in Artificial Intelligence**  
 University of North Carolina at Charlotte
 
-**Bachelor of Technology in Computer Science and Engineering**
+***Bachelor of Technology in Computer Science and Engineering**  
 BVRIT HYDERABAD College of Engineering for Women
